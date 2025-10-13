@@ -3,7 +3,7 @@
 
 - 👋 Hi, I’m @Mistral-valaise
 - 👀 I’m interested in Monitoring, Observability, Machine learning & AI
-- 🌱 I’m currently learning Dev-Ops & Cloud computing 
+- 🌱 I’m currently learning Site Reliabily engineering, Dev-Ops, kubernetes, Machine learning, AI & Cloud computing 
 - 💞️ I’m looking to collaborate on Monitoring & Observability with Prometheus , grafana opentelemetry collector
 - 📫 you can reach me in Berlin
 - 

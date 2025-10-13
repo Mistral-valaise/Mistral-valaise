@@ -1,7 +1,7 @@
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mistral-valaise-nembot-91a621164) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/valaise16) 
-
-- 👋 Hi, I’m @Mistral-valaise
+## 👨🏿‍🚀 about me:
+- 👋 Hi, I’m Mistral
 - 👀 I’m interested in Monitoring, Observability, Machine learning & AI
 - 🌱 I’m currently learning Site Reliabily engineering, Dev-Ops, kubernetes, Machine learning, AI & Cloud computing 
 - 💞️ I’m looking to collaborate on Monitoring & Observability with Prometheus , grafana opentelemetry collector
